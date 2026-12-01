@@ -1,0 +1,28 @@
+[
+  {
+    "service": "Gender and Development (GAD) Corner",
+    "slug": "gad-corner",
+    "type": "information",
+    "description": "GAD programs and information published by the Municipality of Bulakan.",
+    "url": "https://elgu-bulacan-bulacan-news.e.gov.ph/GADcorner",
+    "officeSlug": [
+      "gender-and-development-office"
+    ],
+    "category": {
+      "name": "Social Services",
+      "slug": "social-services-assistance"
+    },
+    "quickInfo": {
+      "fee": "Free to browse",
+      "whoCanApply": "Public",
+      "appointmentType": "Online"
+    },
+    "updatedAt": "2026-08-02T00:00:00Z",
+    "sources": [
+      {
+        "name": "Bulakan eLGU GAD Corner",
+        "url": "https://elgu-bulacan-bulacan-news.e.gov.ph/GADcorner"
+      }
+    ]
+  }
+]

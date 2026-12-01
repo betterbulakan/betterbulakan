@@ -1,0 +1,108 @@
+{
+  "services": [
+    {
+      "service_number": "1.1",
+      "service_name": "View Official Citizen's Charter (PDF)",
+      "office_division": "MUNICIPAL GOVERNMENT OF BULAKAN",
+      "classification": "Simple",
+      "type_of_transaction": "G2C",
+      "who_may_avail": "All residents and clients of the Municipality of Bulakan, Bulacan",
+      "requirements": [
+        {
+          "requirement": "None for viewing the public charter",
+          "where_to_secure": "N/A"
+        }
+      ],
+      "client_steps": [
+        {
+          "client_steps": "Open the official Citizen's Charter PDF published by the LGU",
+          "agency_action": "Provide public charter document",
+          "fees_to_be_paid": "None",
+          "processing_time": "Immediate",
+          "person_responsible": "Municipal Government of Bulakan"
+        }
+      ],
+      "total_fees": "None",
+      "total_processing_time": "Immediate",
+      "website": "https://drive.google.com/file/d/13qUeSH-ibdJk3axJZ5qdEVhnxA2Gh-gG/view"
+    },
+    {
+      "service_number": "1.2",
+      "service_name": "eLGU Online Services (Business, Clearances, Civil Registry)",
+      "office_division": "MUNICIPAL GOVERNMENT OF BULAKAN",
+      "classification": "Simple",
+      "type_of_transaction": "G2C / G2B",
+      "who_may_avail": "Residents and business owners transacting with the Municipality of Bulakan",
+      "requirements": [
+        {
+          "requirement": "Valid ID and documents required by the specific eLGU service",
+          "where_to_secure": "Applicant / relevant national agencies"
+        }
+      ],
+      "client_steps": [
+        {
+          "client_steps": "Open the Bulakan eLGU portal and select the needed service",
+          "agency_action": "Process online or over-the-counter application",
+          "fees_to_be_paid": "Varies by service",
+          "processing_time": "Varies by service",
+          "person_responsible": "Relevant municipal office via eLGU"
+        }
+      ],
+      "total_fees": "Varies",
+      "total_processing_time": "Varies",
+      "website": "https://elgu-bulacan-bulacan-news.e.gov.ph/home"
+    },
+    {
+      "service_number": "1.3",
+      "service_name": "Browse Municipal Ordinances",
+      "office_division": "SANGGUNIANG BAYAN",
+      "classification": "Simple",
+      "type_of_transaction": "G2C",
+      "who_may_avail": "All residents and the general public",
+      "requirements": [
+        {
+          "requirement": "None for browsing published ordinances",
+          "where_to_secure": "N/A"
+        }
+      ],
+      "client_steps": [
+        {
+          "client_steps": "Open the ordinances page on the Bulakan eLGU portal or DILG LGRC library",
+          "agency_action": "Publish ordinances for public viewing",
+          "fees_to_be_paid": "None",
+          "processing_time": "Immediate",
+          "person_responsible": "Sangguniang Bayan / eLGU"
+        }
+      ],
+      "total_fees": "None",
+      "total_processing_time": "Immediate",
+      "website": "https://elgu-bulacan-bulacan-news.e.gov.ph/ordinances"
+    },
+    {
+      "service_number": "1.4",
+      "service_name": "Contact the Municipal Mayor's Office",
+      "office_division": "OFFICE OF THE MAYOR",
+      "classification": "Simple",
+      "type_of_transaction": "G2C",
+      "who_may_avail": "All residents and clients",
+      "requirements": [
+        {
+          "requirement": "Inquiry details or request letter as needed",
+          "where_to_secure": "Applicant"
+        }
+      ],
+      "client_steps": [
+        {
+          "client_steps": "Call, email, or visit the Mayor's Office at the Municipal Hall, Poblacion, Bulakan, Bulacan",
+          "agency_action": "Receive and route inquiry",
+          "fees_to_be_paid": "None",
+          "processing_time": "During office hours",
+          "person_responsible": "Office of the Mayor"
+        }
+      ],
+      "total_fees": "None",
+      "total_processing_time": "During office hours",
+      "website": "https://elgu-bulacan-bulacan-news.e.gov.ph/home"
+    }
+  ]
+}

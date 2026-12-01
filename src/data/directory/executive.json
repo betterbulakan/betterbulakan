@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "office-of-the-mayor",
+    "name": "Vergel C. Meneses",
+    "role": "Mayor",
+    "office": "Office of the Mayor",
+    "address": "Municipal Hall, Poblacion, Bulakan, Bulacan 3017",
+    "phone": "(044) 760-0374",
+    "email": "mo.bulakanbulacan@gmail.com",
+    "website": "https://www.facebook.com/vergel.c.meneses",
+    "isElected": true,
+    "personId": "meneses-vergel-c"
+  },
+  {
+    "slug": "office-of-the-vice-mayor",
+    "name": "Aron Ronald R. Cruz",
+    "role": "Vice Mayor",
+    "office": "Office of the Vice Mayor",
+    "address": "Municipal Hall, Poblacion, Bulakan, Bulacan 3017",
+    "phone": "(044) 760-0374",
+    "email": null,
+    "website": null,
+    "isElected": true,
+    "personId": "cruz-aron-ronald-r"
+  }
+]

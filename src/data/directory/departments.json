@@ -1,0 +1,106 @@
+[
+  {
+    "slug": "office-of-the-mayor",
+    "office_name": "OFFICE OF THE MAYOR",
+    "address": "Municipal Hall, Poblacion, Bulakan, Bulacan 3017",
+    "trunkline": ["(044) 760-0374", "(044) 760-5542"],
+    "website": "https://elgu-bulacan-bulacan-news.e.gov.ph/home",
+    "email": "mo.bulakanbulacan@gmail.com",
+    "department_head": {
+      "name": "Vergel C. Meneses",
+      "contact": "(044) 760-0374",
+      "email": "mo.bulakanbulacan@gmail.com"
+    }
+  },
+  {
+    "slug": "office-of-the-vice-mayor",
+    "office_name": "OFFICE OF THE VICE MAYOR",
+    "address": "Municipal Hall, Poblacion, Bulakan, Bulacan 3017",
+    "trunkline": ["(044) 760-0374"],
+    "website": null,
+    "email": null,
+    "department_head": {
+      "name": "Aron Ronald R. Cruz",
+      "contact": null,
+      "email": null
+    }
+  },
+  {
+    "slug": "sangguniang-bayan",
+    "office_name": "SANGGUNIANG BAYAN",
+    "address": "Municipal Hall, Poblacion, Bulakan, Bulacan 3017",
+    "trunkline": ["(044) 760-0374"],
+    "website": "https://elgu-bulacan-bulacan-news.e.gov.ph/ordinances",
+    "email": null,
+    "department_head": {
+      "name": null,
+      "contact": null,
+      "email": null
+    }
+  },
+  {
+    "slug": "municipal-planning-and-development-office",
+    "office_name": "MUNICIPAL PLANNING AND DEVELOPMENT OFFICE",
+    "address": "Municipal Hall, Poblacion, Bulakan, Bulacan 3017",
+    "trunkline": ["(044) 760-0374 local 113", "(044) 792-0767"],
+    "website": "https://bulacan.gov.ph/cities-and-municipalities/bulakan/",
+    "email": null,
+    "department_head": {
+      "name": "Engr. Jose Albert C. Ferrer (OIC)",
+      "contact": "(044) 792-0767",
+      "email": null
+    }
+  },
+  {
+    "slug": "business-permit-and-licensing-office",
+    "office_name": "BUSINESS PERMIT AND LICENSING OFFICE",
+    "address": "Municipal Hall, Poblacion, Bulakan, Bulacan 3017",
+    "trunkline": ["(044) 760-0374"],
+    "website": "https://elgu-bulacan-bulacan-news.e.gov.ph/home",
+    "email": null,
+    "department_head": {
+      "name": null,
+      "contact": null,
+      "email": null
+    }
+  },
+  {
+    "slug": "local-civil-registry-office",
+    "office_name": "LOCAL CIVIL REGISTRY OFFICE",
+    "address": "Municipal Hall, Poblacion, Bulakan, Bulacan 3017",
+    "trunkline": ["(044) 760-0374"],
+    "website": "https://elgu-bulacan-bulacan-news.e.gov.ph/home",
+    "email": null,
+    "department_head": {
+      "name": null,
+      "contact": null,
+      "email": null
+    }
+  },
+  {
+    "slug": "municipal-disaster-risk-reduction-and-management-office",
+    "office_name": "MUNICIPAL DISASTER RISK REDUCTION AND MANAGEMENT OFFICE",
+    "address": "Municipal Hall, Poblacion, Bulakan, Bulacan 3017",
+    "trunkline": ["(044) 760-0374"],
+    "website": null,
+    "email": null,
+    "department_head": {
+      "name": null,
+      "contact": null,
+      "email": null
+    }
+  },
+  {
+    "slug": "gender-and-development-office",
+    "office_name": "GENDER AND DEVELOPMENT OFFICE",
+    "address": "Municipal Hall, Poblacion, Bulakan, Bulacan 3017",
+    "trunkline": ["(044) 760-0374"],
+    "website": "https://elgu-bulacan-bulacan-news.e.gov.ph/GADcorner",
+    "email": null,
+    "department_head": {
+      "name": null,
+      "contact": null,
+      "email": null
+    }
+  }
+]

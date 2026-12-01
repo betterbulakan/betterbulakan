@@ -1,0 +1,305 @@
+[
+  {
+    "service": "Browse Municipal Ordinances",
+    "slug": "browse-municipal-ordinances",
+    "serviceNumber": "1.3",
+    "source": "citizens-charter",
+    "type": "transaction",
+    "officeDivision": "SANGGUNIANG BAYAN",
+    "officeSlug": "12th-sangguniang-bayan",
+    "category": {
+      "name": "Infrastructure & Public Works",
+      "slug": "infrastructure-public-works"
+    },
+    "classification": "Simple",
+    "typeOfTransaction": "G2C",
+    "whoMayAvail": "All residents and the general public",
+    "dataComplete": true,
+    "needsVerification": false,
+    "detailedRequirements": [
+      {
+        "requirement": "None for browsing published ordinances",
+        "where_to_secure": "N/A"
+      }
+    ],
+    "clientSteps": [
+      {
+        "client_steps": "Open the ordinances page on the Bulakan eLGU portal or DILG LGRC library",
+        "agency_action": "Publish ordinances for public viewing",
+        "fees_to_be_paid": "None",
+        "processing_time": "Immediate",
+        "person_responsible": "Sangguniang Bayan / eLGU"
+      }
+    ],
+    "website": "https://elgu-bulacan-bulacan-news.e.gov.ph/ordinances"
+  },
+  {
+    "service": "Contact the Municipal Mayor's Office",
+    "slug": "contact-the-municipal-mayors-office",
+    "serviceNumber": "1.4",
+    "source": "citizens-charter",
+    "type": "transaction",
+    "officeDivision": "OFFICE OF THE MAYOR",
+    "officeSlug": "",
+    "category": {
+      "name": "Infrastructure & Public Works",
+      "slug": "infrastructure-public-works"
+    },
+    "classification": "Simple",
+    "typeOfTransaction": "G2C",
+    "whoMayAvail": "All residents and clients",
+    "dataComplete": true,
+    "needsVerification": false,
+    "detailedRequirements": [
+      {
+        "requirement": "Inquiry details or request letter as needed",
+        "where_to_secure": "Applicant"
+      }
+    ],
+    "clientSteps": [
+      {
+        "client_steps": "Call, email, or visit the Mayor's Office at the Municipal Hall, Poblacion, Bulakan, Bulacan",
+        "agency_action": "Receive and route inquiry",
+        "fees_to_be_paid": "None",
+        "processing_time": "During office hours",
+        "person_responsible": "Office of the Mayor"
+      }
+    ],
+    "website": "https://elgu-bulacan-bulacan-news.e.gov.ph/home"
+  },
+  {
+    "service": "eLGU Online Services (Business, Clearances, Civil Registry)",
+    "slug": "elgu-online-services-business-clearances-civil-registry",
+    "serviceNumber": "1.2",
+    "source": "citizens-charter",
+    "type": "transaction",
+    "officeDivision": "MUNICIPAL GOVERNMENT OF BULAKAN",
+    "officeSlug": "",
+    "category": {
+      "name": "Infrastructure & Public Works",
+      "slug": "infrastructure-public-works"
+    },
+    "classification": "Simple",
+    "typeOfTransaction": "G2C / G2B",
+    "whoMayAvail": "Residents and business owners transacting with the Municipality of Bulakan",
+    "dataComplete": true,
+    "needsVerification": false,
+    "detailedRequirements": [
+      {
+        "requirement": "Valid ID and documents required by the specific eLGU service",
+        "where_to_secure": "Applicant / relevant national agencies"
+      }
+    ],
+    "clientSteps": [
+      {
+        "client_steps": "Open the Bulakan eLGU portal and select the needed service",
+        "agency_action": "Process online or over-the-counter application",
+        "fees_to_be_paid": "Varies by service",
+        "processing_time": "Varies by service",
+        "person_responsible": "Relevant municipal office via eLGU"
+      }
+    ],
+    "website": "https://elgu-bulacan-bulacan-news.e.gov.ph/home"
+  },
+  {
+    "service": "eLGU Online Transactions",
+    "slug": "elgu-online-transactions",
+    "type": "transaction",
+    "description": "Official eLGU portal for Bulakan transactions — business permits, clearances, civil registry, and related municipal services.",
+    "url": "https://elgu-bulacan-bulacan-news.e.gov.ph/home",
+    "officeSlug": [
+      "business-permit-and-licensing-office",
+      "local-civil-registry-office"
+    ],
+    "category": {
+      "name": "Business & Trade",
+      "slug": "business-trade-investment"
+    },
+    "steps": [
+      "Open the Bulakan eLGU portal.",
+      "Select the service you need (business, clearance, civil registry, etc.).",
+      "Complete the online or over-the-counter requirements."
+    ],
+    "quickInfo": {
+      "fee": "Varies by service",
+      "whoCanApply": "Residents and business owners",
+      "appointmentType": "Online / walk-in via eLGU"
+    },
+    "updatedAt": "2026-08-02T00:00:00Z",
+    "sources": [
+      {
+        "name": "Bulakan eLGU",
+        "url": "https://elgu-bulacan-bulacan-news.e.gov.ph/home"
+      }
+    ],
+    "source": "community"
+  },
+  {
+    "service": "Gender and Development (GAD) Corner",
+    "slug": "gad-corner",
+    "type": "information",
+    "description": "GAD programs and information published by the Municipality of Bulakan.",
+    "url": "https://elgu-bulacan-bulacan-news.e.gov.ph/GADcorner",
+    "officeSlug": ["gender-and-development-office"],
+    "category": {
+      "name": "Social Services",
+      "slug": "social-services-assistance"
+    },
+    "quickInfo": {
+      "fee": "Free to browse",
+      "whoCanApply": "Public",
+      "appointmentType": "Online"
+    },
+    "updatedAt": "2026-08-02T00:00:00Z",
+    "sources": [
+      {
+        "name": "Bulakan eLGU GAD Corner",
+        "url": "https://elgu-bulacan-bulacan-news.e.gov.ph/GADcorner"
+      }
+    ],
+    "source": "community"
+  },
+  {
+    "service": "Mayor's Office Contact",
+    "slug": "mayors-office-contact",
+    "type": "information",
+    "description": "Reach the Office of the Mayor — Hon. Vergel C. Meneses — for municipal inquiries.",
+    "officeSlug": ["office-of-the-mayor"],
+    "category": {
+      "name": "Government Information",
+      "slug": "government-information"
+    },
+    "quickInfo": {
+      "fee": "None",
+      "whoCanApply": "Public",
+      "appointmentType": "Phone / email / walk-in",
+      "documents": "As needed for your request"
+    },
+    "steps": [
+      "Call (044) 760-0374 or (044) 760-5542.",
+      "Email mo.bulakanbulacan@gmail.com.",
+      "Visit Municipal Hall, Poblacion (San Jose), Bulakan, Bulacan 3017."
+    ],
+    "updatedAt": "2026-08-02T00:00:00Z",
+    "sources": [
+      {
+        "name": "Provincial Government of Bulacan — Bulakan page",
+        "url": "https://bulacan.gov.ph/cities-and-municipalities/bulakan/"
+      }
+    ],
+    "source": "community"
+  },
+  {
+    "service": "Municipal Ordinances",
+    "slug": "municipal-ordinances",
+    "type": "information",
+    "description": "Published ordinances of the Sangguniang Bayan of Bulakan, including appropriation ordinances.",
+    "url": "https://elgu-bulacan-bulacan-news.e.gov.ph/ordinances",
+    "officeSlug": ["sangguniang-bayan"],
+    "category": {
+      "name": "Government Information",
+      "slug": "government-information"
+    },
+    "quickInfo": {
+      "fee": "Free to browse",
+      "whoCanApply": "Public",
+      "appointmentType": "Online"
+    },
+    "updatedAt": "2026-08-02T00:00:00Z",
+    "sources": [
+      {
+        "name": "Bulakan eLGU Ordinances",
+        "url": "https://elgu-bulacan-bulacan-news.e.gov.ph/ordinances"
+      },
+      {
+        "name": "DILG LGRC Bulakan ordinances library",
+        "url": "https://www.lgrcbulacan.region3.dilg.gov.ph/e-library/lgu-ordinances/bulakan"
+      }
+    ],
+    "source": "community"
+  },
+  {
+    "service": "Official Citizen's Charter (PDF)",
+    "slug": "citizens-charter-pdf",
+    "type": "information",
+    "description": "Official Citizen's Charter of the Municipality of Bulakan — requirements, fees, and processing times for frontline services.",
+    "url": "https://drive.google.com/file/d/13qUeSH-ibdJk3axJZ5qdEVhnxA2Gh-gG/view",
+    "officeSlug": ["office-of-the-mayor"],
+    "category": {
+      "name": "Government Information",
+      "slug": "government-information"
+    },
+    "quickInfo": {
+      "fee": "Free to view",
+      "whoCanApply": "Public",
+      "appointmentType": "Online document"
+    },
+    "updatedAt": "2026-08-02T00:00:00Z",
+    "sources": [
+      {
+        "name": "Municipality of Bulakan eLGU",
+        "url": "https://elgu-bulacan-bulacan-news.e.gov.ph/home"
+      }
+    ],
+    "source": "community"
+  },
+  {
+    "service": "Provincial information — Bulakan",
+    "slug": "provincial-bulakan-profile",
+    "type": "information",
+    "description": "Official provincial profile for Bulakan: history, barangays, officials, and contact numbers.",
+    "url": "https://bulacan.gov.ph/cities-and-municipalities/bulakan/",
+    "officeSlug": ["municipal-planning-and-development-office"],
+    "category": {
+      "name": "Government Information",
+      "slug": "government-information"
+    },
+    "quickInfo": {
+      "fee": "Free",
+      "whoCanApply": "Public",
+      "appointmentType": "Online"
+    },
+    "updatedAt": "2026-08-02T00:00:00Z",
+    "sources": [
+      {
+        "name": "bulacan.gov.ph",
+        "url": "https://bulacan.gov.ph/cities-and-municipalities/bulakan/"
+      }
+    ],
+    "source": "community"
+  },
+  {
+    "service": "View Official Citizen's Charter (PDF)",
+    "slug": "view-official-citizens-charter-pdf",
+    "serviceNumber": "1.1",
+    "source": "citizens-charter",
+    "type": "transaction",
+    "officeDivision": "MUNICIPAL GOVERNMENT OF BULAKAN",
+    "officeSlug": "",
+    "category": {
+      "name": "Infrastructure & Public Works",
+      "slug": "infrastructure-public-works"
+    },
+    "classification": "Simple",
+    "typeOfTransaction": "G2C",
+    "whoMayAvail": "All residents and clients of the Municipality of Bulakan, Bulacan",
+    "dataComplete": true,
+    "needsVerification": false,
+    "detailedRequirements": [
+      {
+        "requirement": "None for viewing the public charter",
+        "where_to_secure": "N/A"
+      }
+    ],
+    "clientSteps": [
+      {
+        "client_steps": "Open the official Citizen's Charter PDF published by the LGU",
+        "agency_action": "Provide public charter document",
+        "fees_to_be_paid": "None",
+        "processing_time": "Immediate",
+        "person_responsible": "Municipal Government of Bulakan"
+      }
+    ],
+    "website": "https://drive.google.com/file/d/13qUeSH-ibdJk3axJZ5qdEVhnxA2Gh-gG/view"
+  }
+]

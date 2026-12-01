@@ -1,0 +1,68 @@
+{
+  "lgu": {
+    "name": "Bulakan",
+    "fullName": "Municipality of Bulakan",
+    "shortName": "BLK",
+    "province": "Bulacan",
+    "districtEngineeringOffice": "Bulacan 1st DEO",
+    "region": "Region III",
+    "regionCode": "030000000",
+    "type": "municipality",
+    "officialWebsite": "https://elgu-bulacan-bulacan-news.e.gov.ph/home",
+    "provinceWebsite": "https://bulacan.gov.ph"
+  },
+  "portal": {
+    "name": "BetterBulakan",
+    "domain": "betterbulakan.org",
+    "baseUrl": "https://betterbulakan.vercel.app",
+    "tagline": "Community Powered Bulakan Portal",
+    "description": "Community-powered portal of the Municipality of Bulakan, Bulacan.",
+    "brandColor": "#0b5cad",
+    "navbarTagline": "A Community-run portal for",
+    "footerBrandName": "Better Bulakan",
+    "footerTagline": "Community Civic Portal",
+    "logoWhitePath": "/logos/svg/betterlb-icon-white.svg",
+    "navbarLogoPath": "/logos/svg/betterlb-icon-colored.svg",
+    "defaultOgImagePath": "/logos/svg/betterlb-icon-colored.svg",
+    "faviconPath": "/logos/png/betterlb-banner-colored.png",
+    "faviconSvgPath": "/logos/svg/betterlb-logo-primary.svg",
+    "appleTouchIconPath": "/logos/png/betterlb-banner-inverted.png",
+    "githubUrl": "https://github.com/kuyacarlo/betterbulakan",
+    "discordUrl": "https://discord.gg/dA6tkU4FYS",
+    "facebookUrl": "https://www.facebook.com/vergel.c.meneses",
+    "contactEmail": "mo.bulakanbulacan@gmail.com"
+  },
+  "location": {
+    "coordinates": {
+      "lat": 14.7947,
+      "lon": 120.8789
+    },
+    "weather": {
+      "defaultCity": "Bulakan",
+      "enabled": true
+    }
+  },
+  "transparency": {
+    "procurement": {
+      "organizationName": "MUNICIPALITY OF BULAKAN, BULACAN",
+      "externalDashboard": "https://transparency.bettergov.ph/organizations/"
+    },
+    "infrastructure": {
+      "searchString": "Bulakan",
+      "exactMatchTargets": ["bulakan"]
+    }
+  },
+  "dataPaths": {
+    "departments": "src/data/directory/departments.json",
+    "barangays": "src/data/directory/barangays.json",
+    "executive": "src/data/directory/executive.json",
+    "legislative": "src/data/directory/legislative.json",
+    "services": "src/data/services/categories"
+  },
+  "features": {
+    "openLGU": false,
+    "transparency": true,
+    "tourism": false,
+    "statistics": true
+  }
+}

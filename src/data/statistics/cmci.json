@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "source": "Cities and Municipalities Competitiveness Index (CMCI)",
+    "years": [
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "lgu": "Bulakan",
+    "province": "Bulacan",
+    "region": "Region III",
+    "notes": "Awaiting verified Bulakan CMCI series. Placeholder empty scores."
+  },
+  "overall_score": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "pillars": []
+}
